@@ -1,0 +1,5 @@
+name=input("enter your name:")
+age=int(input("enter your age:"))
+city=input("enter your city:")
+goal=input("enter your goal:")
+print("name:",name,"|","age:",age,"|","city:",city,"|","goal:",goal)
